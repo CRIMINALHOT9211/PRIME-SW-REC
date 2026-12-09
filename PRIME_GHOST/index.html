@@ -390,7 +390,7 @@ select.chip option{background:var(--card);color:var(--foreground)}
 'use strict';
 
 /* ════════════════════════════ helpers ════════════════════════════ */
-const JSON_URL = './selection_way.json';
+const JSON_URL = './batches.json';
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const str = v => typeof v === 'string' ? v.trim() : (typeof v === 'number' && isFinite(v) ? String(v) : '');
